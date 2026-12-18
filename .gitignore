@@ -1,0 +1,42 @@
+# ---- Terraform ----
+# Local provider/module install directories
+**/.terraform/*
+
+# Keep the dependency lock file (it is committed) but ignore the plugin cache
+!**/.terraform.lock.hcl
+
+# State files - MUST never be committed (they contain resource data and secrets)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Saved plans
+*.tfplan
+tfplan
+tfplan.json
+
+# ---- Variable files ----
+# Default-deny. Variable files are the most likely place for a tenant identifier
+# or a pasted secret to end up, so nothing is committable unless listed below.
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+# Module repositories publish example variable files only. Real values live in the
+# deployment repository.
+!examples/**/*.tfvars
+# Operator-local overrides and real tenant values: never committable, anywhere.
+# Re-stated after the exceptions above so that no negation can reach them.
+**/local.auto.tfvars
+**/terraform.tfvars
+**/*.local.tfvars
+**/*.auto.tfvars.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
