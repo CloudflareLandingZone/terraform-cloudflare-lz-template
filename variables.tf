@@ -1,4 +1,4 @@
-# Every variable MUST have a type and a description.
+# Every variable MUST have a type and a description (enforced by tflint).
 # Provide sane, secure defaults where one exists; leave truly required inputs
 # without a default. Add validation blocks for constrained values.
 #

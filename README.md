@@ -138,7 +138,8 @@ Module `x_y` lives in `terraform-cloudflare-lz-x-y`. Every module targets the
   layer, which receives it as a `sensitive` `TF_VAR_` variable. A module never
   reads the environment or a file for one, never ships a default for one, and
   marks any secret it has to output `sensitive`.
-- **Document every variable and output.** Each needs a type and a description.
+- **Document every variable and output.** Each needs a type and a description;
+  TFLint enforces both (`.tflint.hcl`).
 - **Treat the variable schema as an interface.** Layers pin a version and decide
   whether they can take a bump. A change that makes existing input invalid, or
   changes resource addresses so that something is replaced, is a major
@@ -258,6 +259,7 @@ repository:
 | Job | What it does |
 |---|---|
 | `terraform fmt` | Formatting, recursive |
+| `tflint` | The `recommended` preset plus documented and typed variables and outputs, naming, and pinned versions (`.tflint.hcl`), recursive |
 | `terraform init / validate` | The module and every example, with no backend |
 | `terraform plan (offline)` | Every `examples/*` directory, with a dummy token. Skipped, with a notice, for a module that declares a data source |
 | `secret scan` | betterleaks, plus a strict Cloudflare token-prefix guard |
