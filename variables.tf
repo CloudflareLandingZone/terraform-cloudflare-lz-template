@@ -1,9 +1,9 @@
-# Every variable MUST have a type and a description (enforced by tflint).
+# Every variable MUST have a type and a description.
 # Provide sane, secure defaults where one exists; leave truly required inputs
 # without a default. Add validation blocks for constrained values.
 #
 # The declarations below are commented out so the template lints clean. Uncomment
-# and adapt when you copy this directory to modules/<name>.
+# and adapt when you create a module from this template.
 
 # variable "zone_id" {
 #   type        = string

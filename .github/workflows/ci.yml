@@ -2,9 +2,9 @@
 # credentials and touches no Cloudflare account. A green push to main is tagged
 # with the next SemVer version, driven by #major / #minor / #patch in the commits.
 #
-# Injected by the Cloudflare Landing Zone Release Manager. Module repositories are
-# strict mirrors, so an edit made here is reverted on the next release - change
-# templates/module in the Release Manager instead.
+# Every module repository carries a copy of this file, and new modules take it
+# from terraform-cloudflare-lz-template. Change it there and copy the change to
+# the existing module repositories, so they do not drift apart.
 name: CI
 
 on:

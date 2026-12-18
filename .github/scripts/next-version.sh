@@ -9,8 +9,9 @@
 #   #patch / no keyword -> vX.Y.Z+1
 # The first release is always v1.0.0, whatever its commits say.
 #
-# Injected by the Cloudflare Landing Zone Release Manager. Change it in
-# templates/module there, not in a module repository.
+# Every module repository carries a copy of this file, and new modules take it
+# from terraform-cloudflare-lz-template. Change it there and copy the change to
+# the existing module repositories.
 set -euo pipefail
 
 semver='^v[0-9]+\.[0-9]+\.[0-9]+$'
