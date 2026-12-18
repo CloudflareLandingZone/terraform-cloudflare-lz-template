@@ -4,7 +4,7 @@
 # data sources, and every input a literal. The IDs are placeholders from no real
 # account; keep them that way so the example stays customer-agnostic.
 #
-# When you copy this directory to modules/<name>, keep examples/basic and fill in
+# When you create a module from this template, keep examples/basic and fill in
 # the module block below so the plan creates at least one of each resource the
 # module manages. A module with required inputs and no example is not planned.
 

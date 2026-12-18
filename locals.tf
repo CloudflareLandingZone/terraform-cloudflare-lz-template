@@ -2,8 +2,8 @@
 #
 # Every module keeps the logic that turns operator-facing variables into
 # provider-shaped values here, so main.tf reads as a plain declaration of
-# resources. See modules/zone_base/locals.tf and modules/waf/locals.tf for
-# worked examples.
+# resources. See locals.tf in terraform-cloudflare-lz-zone-base and
+# terraform-cloudflare-lz-waf for worked examples.
 #
 # Rules of thumb:
 #   - Cheap, single-field checks (types, enums, ranges, required fields) belong
